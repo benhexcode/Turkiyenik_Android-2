@@ -1,0 +1,22 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.turkiyenik.app'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.turkiyenik.app'
+        minSdk 24
+        targetSdk 36
+        // Play Store'a yüklerken: versionCode, mağazadaki son sürümden BÜYÜK olmalı
+        versionCode 5
+        versionName '1.5'
+    }
+    buildTypes {
+        release { minifyEnabled false }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

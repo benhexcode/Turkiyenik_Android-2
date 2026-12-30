@@ -1,0 +1,14 @@
+APK DERLEME
+1) Zip'i çıkar. Android Studio > File > Open > "Turkiyenik" klasörünü seç.
+2) Sync bitsin (ilk seferde internet gerekir; SDK 36 isterse "Install" de).
+3) Build > Build App Bundle(s) / APK(s) > Build APK(s)
+   Çıktı: app/build/outputs/apk/debug/app-debug.apk
+
+PLAY STORE
+- Build > Generate Signed App Bundle / APK ile, daha önce kullandığın AYNI anahtarla (.jks) imzala.
+- app/build.gradle içindeki versionCode mağazadaki sürümden büyük olmalı.
+
+NOT: Telefonda Play Store'dan kurulu Türkiyenik varsa debug APK üzerine kurulmaz
+(imza farklı). Denemek için eskisini kaldırman gerekir; misafir/yerel veriler silinir.
+
+Web dosyasını güncellemek için: app/src/main/assets/index.html
